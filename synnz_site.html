@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S.Y.N.N.Z | Selim Yeminli Nizam — Resmî Sayfa</title>
+<meta name="description" content="S.Y.N.N.Z | Selim Yeminli Nizam — Sessiz Yemin Düzeni. Sessizlik • Sadakat • Nizam.">
+<style>
+  :root{
+    --bg:#0b0b0f;
+    --panel:#121218;
+    --accent:#e0192d;
+    --accent-2:#ff3b3b;
+    --text:#e6e7ea;
+    --muted:#9aa0a6;
+    --stroke:rgba(255,255,255,.06);
+    --glow:0 0 40px rgba(224,25,45,.35), 0 0 12px rgba(224,25,45,.6) inset;
+    --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    background: radial-gradient(1200px 600px at 80% -10%, rgba(224,25,45,.20), transparent 60%),
+                radial-gradient(900px 500px at 10% 110%, rgba(224,25,45,.12), transparent 60%),
+                var(--bg);
+    color:var(--text);
+    font:16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, "Noto Sans", "Hiragino Sans", "Helvetica Neue", Arial, sans-serif;
+  }
+  .hero{
+    position:relative;
+    min-height:56vh;
+    padding:72px 24px 64px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    overflow:hidden;
+    background:
+      radial-gradient(70% 100% at 50% 0%, rgba(224,25,45,.20) 0%, transparent 60%),
+      linear-gradient(180deg, rgba(0,0,0,.0), rgba(0,0,0,.35)),
+      #0a0a0e url('https://i.imgur.com/0GvC764.png') center/cover no-repeat;
+    border-bottom:1px solid var(--stroke);
+  }
+  .hero::after{
+    content:"";
+    position:absolute; inset:-2px;
+    background: radial-gradient(1000px 300px at 50% 100%,
+      rgba(224,25,45,.18), transparent 60%);
+    pointer-events:none;
+  }
+  .badge{
+    display:inline-flex; gap:8px; align-items:center;
+    padding:6px 12px;
+    border:1px solid var(--stroke);
+    color:var(--muted);
+    border-radius:999px;
+    backdrop-filter: blur(6px);
+    background:rgba(0,0,0,.25);
+  }
+  .title{
+    font-size:clamp(34px, 6vw, 62px);
+    margin:14px 0 6px;
+    letter-spacing:.06em;
+    font-weight:800;
+    text-transform:uppercase;
+    text-shadow:0 2px 0 rgba(0,0,0,.35), 0 0 24px rgba(224,25,45,.45);
+  }
+  .subtitle{
+    margin:0;
+    font-weight:600;
+    color:#ffe8ea;
+    letter-spacing:.08em;
+  }
+  .cta-row{margin-top:28px; display:flex; gap:14px; flex-wrap:wrap; justify-content:center}
+  .btn{
+    padding:12px 18px; border-radius:12px;
+    border:1px solid var(--stroke);
+    background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+    color:var(--text); text-decoration:none; font-weight:700; letter-spacing:.02em;
+  }
+  .btn.primary{
+    background: linear-gradient(180deg, var(--accent), var(--accent-2));
+    border:none; color:#fff; box-shadow: var(--glow);
+  }
+  main{max-width:1120px; margin:-32px auto 72px; padding:0 20px}
+  .grid{
+    display:grid; gap:22px;
+    grid-template-columns: repeat(12, 1fr);
+  }
+  .card{
+    grid-column: span 12;
+    background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01));
+    border:1px solid var(--stroke);
+    border-radius: var(--radius);
+    padding:22px 22px;
+  }
+  .card h2{
+    margin:0 0 8px; font-size:22px; letter-spacing:.04em
+  }
+  .muted{color:var(--muted)}
+  ul{margin:12px 0 0 18px}
+  footer{
+    border-top:1px solid var(--stroke);
+    color:var(--muted); text-align:center; padding:28px 12px; margin-top:48px
+  }
+  @media (min-width:768px){
+    .card.span-6{grid-column: span 6}
+    .card.span-4{grid-column: span 4}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div>
+    <span class="badge">☾ Sessizlik • Sadakat • Nizam ☽</span>
+    <h1 class="title">S.Y.N.N.Z | Selim Yeminli Nizam</h1>
+    <p class="subtitle">Sessiz Yemin Düzeni — Tactical Dominance</p>
+    <div class="cta-row">
+      <a class="btn primary" href="https://steamcommunity.com/groups/synnz" target="_blank" rel="noopener">Steam Grubu</a>
+      <a class="btn" href="https://discord.com/" target="_blank" rel="noopener">Discord</a>
+      <a class="btn" href="https://i.imgur.com/0GvC764.png" target="_blank" rel="noopener">Resmî Banner</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="grid">
+    <section class="card span-6">
+      <h2>Hakkımızda</h2>
+      <p>Sessizlikte doğduk. Yeminle bağlandık. Nizamla şekillendik.<br>
+      Biz, <strong>Selim Yeminli Nizam — Sessiz Yemin Düzeni</strong>'yiz.<br>
+      Disiplin, sadakat ve taktiksel üstünlüğün birleştiği birliğiz.</p>
+      <p class="muted">Menşei: İzmir, Türkiye</p>
+    </section>
+
+    <section class="card span-6">
+      <h2>Operasyonlar</h2>
+      <ul>
+        <li>Battlefield™ 6</li>
+        <li>Outlast Trials</li>
+        <li>Cyberpunk 2067 Operasyonları</li>
+      </ul>
+    </section>
+
+    <section class="card span-4">
+      <h2>Motto</h2>
+      <p><em>“Sessizlik bizim silahımızdır.”</em></p>
+    </section>
+
+    <section class="card span-4">
+      <h2>İlkeler</h2>
+      <ul>
+        <li>Hassasiyet</li>
+        <li>Disiplin</li>
+        <li>Kontrol</li>
+      </ul>
+    </section>
+
+    <section class="card span-4">
+      <h2>Bağlantılar</h2>
+      <ul>
+        <li><a href="https://steamcommunity.com/groups/synnz" target="_blank" rel="noopener">Steam Grubu</a></li>
+        <li><a href="https://discord.com/" target="_blank" rel="noopener">Discord</a></li>
+        <li><a href="https://i.imgur.com/0GvC764.png" target="_blank" rel="noopener">SYNNZ Banner</a></li>
+      </ul>
+    </section>
+  </div>
+
+  <footer>
+    © 2025 SYNNZ Tactical Dominance — İzmir, Türkiye
+  </footer>
+</main>
+
+</body>
+</html>
